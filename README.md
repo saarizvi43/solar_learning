@@ -1,12 +1,16 @@
-# Solar energy learning map
+# Solar Learning
 
-An interactive learning pathway for solar energy, published at
+An open learning pathway for solar energy, published at
 **https://saarizvi43.github.io/solar_learning/**
 
-- `index.html` — three pages, switched by tabs:
-  - **Learning map** (`#map`): six lines (sun & resource, tracking & concentration, performance modelling, device physics, systems, data & analytics) with resources from PVEducation, the PVPMC modelling guide / pvlib-python, and NREL.
-  - **Technologies** (`#technologies`): PV, solar thermal and concentrating solar (trough, linear Fresnel, tower, dish), with a comparison table.
-  - **Installation** (`#installation`): PV and solar-heating installation phases based on NABCEP job task analyses, with US and German/European references.
-- `explainers/` — interactive explainers: sun angles, NREL SPA, Grena 2012, PSA, sun-position comparison, Sassi shading & blocking.
+## Site structure
+
+| Page | What it is |
+|---|---|
+| `index.html` | Home page: six sections (Orientation, Theory, Mathematics, Practice, Modelling, Research) |
+| `map.html` | Learning map with three tabs: `#map`, `#technologies`, `#installation` (`#installation-heating` opens the solar-heating track) |
+| `explainers/` | Interactive explainers: sun angles, NREL SPA, Grena 2012, PSA, sun-position comparison, Sassi shading & blocking |
+
+Deep links to a map station: `map.html#st-<station id>`, for example `map.html#st-sun`, `map.html#st-field`.
 
 All pages are self-contained HTML; no build step.
